@@ -9,6 +9,6 @@ Under construction...
 * [_Remove Overlays_](Remove~Overlays) tool
 * [_Miscellaneous Functions_](Miscellaneous~Functions) tool 
 
-## Workflow Examples
-
-...
+## Other Information
+* Batch conversion
+* Example workflows
