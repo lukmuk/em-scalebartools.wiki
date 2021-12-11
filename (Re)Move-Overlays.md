@@ -10,3 +10,9 @@ Taken from: [Overlay Editing Tools](https://imagej.nih.gov/ij/source/macros/Over
 ### Remove Overlays Tool (x icon)
 
 Remove all overlays, including the scale bar.
+
+Example usage of both tools:
+
+
+
+<img title="Basic usage" src="https://github.com/lukmuk/em-scalebartools/blob/main/images/EMscalebartools_01.gif" alt="Basic usage" data-align="center">
