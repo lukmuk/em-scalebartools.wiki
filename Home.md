@@ -2,6 +2,8 @@
 
 Under construction...
 
+(Installation)[Installation]
+
 ## Documentation
 * [_QuickScaleBar_](QuickScaleBar) tool
 * [_FEI Crop Scale Bar_](FEI-Crop-Scale-Bar) tool
