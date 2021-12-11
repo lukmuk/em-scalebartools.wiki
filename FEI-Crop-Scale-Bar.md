@@ -10,7 +10,7 @@ The scale bar appearance is controlled by the options set for the [QuickScaleBar
 
 `Crop data bar`: Crop data bar of FEI/TFS image (default: `true`)
 
-`Use list from code for cropping value (legacy option)`). Use list-based cropping value as in v0.2 and earlier. **Important: If your cropping does not work with the version 0.21 and higher, copy your determined cropping values into the new if-clause in the code and activate the aforementioned menu option.**
+`Use list from code for cropping value (legacy option)`). Use list-based cropping value as in v0.2 and earlier. This is related to [adding new microscope types](Adding-new-microscope-types). **Important: If your cropping does not work with the version 0.21 and higher, copy your determined cropping values into the new if-clause in the code and activate the aforementioned menu option.**
 
 `Show metadata in log window`: Keep log window open or close it (default: `false`).
 
