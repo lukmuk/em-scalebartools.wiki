@@ -1,2 +1,1 @@
-# Miscellaneous Functions
 Under construction.
