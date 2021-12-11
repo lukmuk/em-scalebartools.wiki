@@ -14,5 +14,5 @@ Under construction...
 ## Other Information
 * Batch conversion
 * Example workflows
-* [Adding new microscope types](Adding new microscope types)
+* [Adding new microscope types](Adding-new-microscope-types)
 * [Changelog](Changelog)
