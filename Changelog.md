@@ -1,5 +1,3 @@
-## Changelog
-
 ### v0.22 (Dec 08, 2021)
 
 * Slightly changed the icon styles.
