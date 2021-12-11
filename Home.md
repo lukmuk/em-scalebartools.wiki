@@ -1,4 +1,4 @@
-# Welcome to the em-scalebartools wiki!
+# Welcome to the em-scalebartools wiki! 🔬
 
 Under construction...
 
