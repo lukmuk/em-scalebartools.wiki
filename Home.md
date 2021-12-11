@@ -12,3 +12,4 @@ Under construction...
 ## Other Information
 * Batch conversion
 * Example workflows
+* [Changelog](Changelog)
