@@ -5,7 +5,7 @@ Under construction...
 ## Documentation
 * [_QuickScaleBar_](QuickScaleBar) tool
 * [_FEI Crop Scale Bar_](FEI-Crop-Scale-Bar) tool
-* [_(Re)Move Overlays_]((Re)Move-Overlays) tool
+* [_(Re)Move Overlays_]((Re)Move-Overlays) tools
 * [_Miscellaneous Functions_](Miscellaneous-Functions) tool
 * [Hotkeys](Hotkeys)
 
