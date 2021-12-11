@@ -1,5 +1,3 @@
-# Usage
-
 The functions allow to drag the scale bar around or to remove it (if the scale bar is added as an overlay to the image).
 
 ### Move Overlays Tool (Circle icon)
