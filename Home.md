@@ -2,7 +2,7 @@
 
 Under construction...
 
-(Installation)[Installation]
+[Installation](Installation)
 
 ## Documentation
 * [_QuickScaleBar_](QuickScaleBar) tool
