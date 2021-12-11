@@ -3,7 +3,7 @@
 Under construction...
 
 ## Documentation
-* _QuickScaleBar_ tool
+* [_QuickScaleBar_](QuickScaleBar) tool
 * _FEI Crop Scale Bar_ tool
 * _Move Overlays_ tool
 * _Remove Overlays_ tool
