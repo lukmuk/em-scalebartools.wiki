@@ -12,7 +12,6 @@ Under construction...
 * [Hotkeys](Hotkeys)
 
 ## Other Information
-* Batch conversion
-* Example workflows
+* [Example usages](Example-usages)
 * [Adding new microscope types](Adding-new-microscope-types)
 * [Changelog](Changelog)
