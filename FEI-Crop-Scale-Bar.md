@@ -5,6 +5,7 @@ The tool will (i) calibrate the image, (ii) optionally remove the info bar at th
 The scale bar appearance is controlled by the options set for the [QuickScaleBar](QuickScaleBar) tool.
 
 # Options
+The options menu can be accessed by a **right-click** on the icon. The following options are available:
 
 `Add scale bar`:  Add scale bar to the FEI/TFS image (default: `true`). Deselect if you, e.g., just want to crop the data bar and scale the image. This can be useful in combination with batch mode to preprocess (scale and remove FEI data bar) a folder of images.
 
