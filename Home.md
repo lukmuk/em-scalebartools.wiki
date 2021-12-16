@@ -1,7 +1,6 @@
-# Welcome to the em-scalebartools wiki! 🔬
+# Welcome to the EMScaleBarTools wiki! 🔬
 
 Under construction... 👷
-
 
 ## Documentation
 * [Installation](Installation)
