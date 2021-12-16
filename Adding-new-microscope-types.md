@@ -1,5 +1,3 @@
-Add a new microscope system type:
-
 **Important: Should not be required for version 0.21 and higher. The cropping value will be determined automatically based on the extracted metadata.**
 
 Currently, only the system types `Helios G4 FX`, `Strata DB`, and `Quanta FEG` are implemented in `FEI Crop Scalebar`. You can add others in the following way:
