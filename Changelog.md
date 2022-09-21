@@ -1,3 +1,11 @@
+### v0.3 (Sept 21, 2022)
+
+* Scale-bar length is now calculated as a 1-2-5 series, thanks to Aleš Kladnik! (#9). As a result, (i) the list with predefined length values and (ii) the option to add extra values were removed
+* Export/Import functionality to store/load parameters as csv files
+* A set of new hotkeys on the numpad
+* General clean-up of the code
+* Linked repository to Zenodo
+
 ### v0.22 (Dec 08, 2021)
 
 * Slightly changed the icon styles.
