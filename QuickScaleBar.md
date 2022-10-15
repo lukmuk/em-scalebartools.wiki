@@ -1,6 +1,8 @@
 # Usage
 
-Adds a scale bar to the front-most image. The image calibration and length unit are assumed to be correct.
+Adds a scale bar to the front-most image. The image calibration and length unit are taken from the image.
+
+<img title="Basic usage" src="https://github.com/lukmuk/em-scalebartools/blob/main/images/EMscalebartools_00.gif" alt="Basic usage" data-align="left" width="450">
 
 # Options
 
