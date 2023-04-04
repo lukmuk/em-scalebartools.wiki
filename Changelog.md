@@ -1,3 +1,6 @@
+### v0.3.2 (April 04, 2023)
+* Update addScalebar() function in FEI/TFS function, which caused rounding errors on the scale bar length.
+
 ### v0.3 (Sept 21, 2022)
 
 * Scale-bar length is now calculated as a 1-2-5 series, thanks to Aleš Kladnik! (#9). As a result, (i) the list with predefined length values and (ii) the option to add extra values were removed
