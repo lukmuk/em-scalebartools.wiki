@@ -1,3 +1,6 @@
+### v0.3.3 (August 07, 2023)
+* Another update to addScalebar() function in FEI/TFS function to prevent rounding errors.
+
 ### v0.3.2 (April 04, 2023)
 * Update addScalebar() function in FEI/TFS function, which caused rounding errors on the scale bar length.
 
