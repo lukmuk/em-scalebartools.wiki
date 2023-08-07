@@ -1,4 +1,4 @@
-### v0.3.3 (August 07, 2023)
+### v0.3.4 (August 07, 2023)
 Third time is a charm.
 Fix rounding issue: If settings lead to scale bar length of less than 1 unit, set it to 1 unit.
 This should prevent most rounding issues I could catch (for now...)
