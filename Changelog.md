@@ -1,4 +1,10 @@
 ### v0.3.3 (August 07, 2023)
+Third time is a charm.
+Fix rounding issue: If settings lead to scale bar length of less than 1 unit, set it to 1 unit.
+This should prevent most rounding issues I could catch (for now...)
+Hopefully the last of these fixes.
+
+### v0.3.3 (August 07, 2023)
 * Another update to addScalebar() function in FEI/TFS function to prevent rounding errors.
 
 ### v0.3.2 (April 04, 2023)
