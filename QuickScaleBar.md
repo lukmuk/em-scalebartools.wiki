@@ -45,5 +45,3 @@ The options menu can be accessed by a **right-click** on the icon. The following
 `rescale_target_px`: Target minimum pixel size for `auto_rescale`. (default: `512`)
 
 `Run custom macro commands`: Run commands specified in next line (default: `false`). In the `Custom macro commands` field, multiple commands must be separated by `;`.
-
-`Consider additional scale bar values`: You can specify a comma-separated list of values which are considered for the scale bar width in addition to the default values (default: `false` and values `75,150` as an example)
