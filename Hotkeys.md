@@ -24,7 +24,7 @@ ALT mode will also switch background colors if present:
 <img title="Basic usage" src="https://github.com/lukmuk/em-scalebartools/blob/main/images/hotkeys_5_bg.gif" alt="Basic usage" data-align="left" width="450">
 
 #### [4], [6] - De-/Increase scale-bar length in 1-2-5 series. With ALT key pressed: Specify a custom scale-bar length in measurement units.
-The upper limit is limited by the image width. The lower limit is limited by length = 1 unit.
+The upper limit is given by the image width. The lower limit is given by length = 1 unit.
 
 <img title="Basic usage" src="https://github.com/lukmuk/em-scalebartools/blob/main/images/hotkeys_4-6.gif" alt="Basic usage" data-align="left" width="450">  
 
