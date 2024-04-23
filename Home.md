@@ -1,6 +1,6 @@
 # Welcome to the EMScaleBarTools wiki! 🔬
 
-Under construction... 👷
+Fiji/ImageJ macro toolset to quickly add a scale bar to a microscopy image.  
 
 ## Documentation
 * [Installation](Installation)
