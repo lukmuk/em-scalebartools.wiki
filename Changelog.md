@@ -1,3 +1,10 @@
+### v0.4 (April 23, 2024)
+
+- Small tweaks to the code, such as better resizing with Numpad hotkeys and more consistent spacing when switching scale bar & label positions
+- **New feature**: Correction of tilted perspective, e.g., for EBSD/FIB-SEM tilts (only pixel size for measurements or re-scaling of the image with [TransformJ](https://imagescience.org/meijering/software/transformj/)). Useful as a "post correction" if tilt correction was not enabled at the microscope during acquisition.
+**Note:** At the moment, it assumes that the y-direction/vertical is the tilted surface. Rotate an image 90° if your x direction is the tilted surface.
+- **New hotkey**: [ s ] for saving as SVG, requires [BioVoxxel Figure Tools](https://github.com/biovoxxel/BioVoxxel-Figure-Tools)
+
 ### v0.3.4 (August 07, 2023)
 Third time is a charm.
 Fix rounding issue: If settings lead to scale bar length of less than 1 unit, set it to 1 unit.
