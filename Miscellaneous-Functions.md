@@ -16,7 +16,7 @@ The correction can be done for "Cross-section" (factor = 1/sin($\theta$)) or "Su
 
 Examples: 
 * Sample tilted to 70° for EBSD, tilt correction of the microscope was *not* used during acquisition. Set "Sample tilt" to 70 and select "Surface".
-* FIB/SEM cross-section at 52° sample tilt, tilt correction of the microscope was *not* used during acquisition. If you want to measure, e.g., the thickness of a layer from the cross-section, set "Sample tilt" to 52 and select "Cross-section".
+* FIB cross-section at 52° sample tilt, tilt correction of the microscope was *not* used during SEM acquisition. If you want to measure, e.g., the thickness of a layer from the cross-section, set "Sample tilt" to 52 and select "Cross-section".
 
 
 
