@@ -1,4 +1,4 @@
-The following hotkeys are enabled when em-scalebartools is selected as a toolset:
+The following hotkeys are enabled when EMScaleBarTools is selected as a toolset:
 
 
 #### [ p ] - Save image as `png`.
