@@ -1,10 +1,14 @@
 The following hotkeys are enabled when em-scalebartools is selected as a toolset:
 
-#### [ j ] - Save image as `jpeg`. Prompts for quality/compression factor.
 
 #### [ p ] - Save image as `png`.
 
-#### [ c ] - Copy image to system clipboard.
+#### [ s ] - Save image as `svg`. Requires [BioVoxxel Figure Tools](https://github.com/biovoxxel/BioVoxxel-Figure-Tools).
+
+#### [ j ] - Save image as `jpeg`. Prompts for quality/compression factor. Please do **not** use `jpeg` in publications.
+
+#### [ c ] - Copy image to system clipboard.  
+Will automatically re-scale small images without interpolation (=nearest neighbor interpolation) if "Auto re-scale images" option is enabled in the QuickScaleBar options.
 
 #### [ t ] - Switch scale bar and label positions.  
 Note: The non-default switched position (label above scale bar) requires additional processing steps and is slower than the default position (scale bar above label).  
