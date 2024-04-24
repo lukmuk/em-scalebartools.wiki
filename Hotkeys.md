@@ -10,6 +10,10 @@ The following hotkeys are enabled when em-scalebartools is selected as a toolset
 #### [ c ] - Copy image to system clipboard.  
 Will automatically re-scale small images without interpolation (=nearest neighbor interpolation) if "Auto re-scale images" option is enabled in the QuickScaleBar options.
 
+Example: Copying a small 16x8 image from Fiji without and with the "Auto re-scale images" option enabled.  
+Notice how PowerPoint automatically interpolates the 16x8 image without the re-scaling option.
+<img title="Basic usage" src="https://github.com/lukmuk/em-scalebartools/blob/main/images/hotkeys_c_autorescale.gif" alt="Basic usage" data-align="left" width="800">
+
 #### [ t ] - Switch scale bar and label positions.  
 Note: The non-default switched position (label above scale bar) requires additional processing steps and is slower than the default position (scale bar above label).  
 It is faster to use the default position for choosing the size/position/length and only switch the scale bar/label in the final step.
