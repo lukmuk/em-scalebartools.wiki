@@ -1,3 +1,17 @@
+### v0.5 (April 9, 2025)
+
+    Bug fix for the "Hide label" option
+    New feature: "Set voxel size and units" function to specify 3D voxel size. This can be used for stacks (e.g. FIB-SEM tomography) and generally anisotropic datasets ( x , y , and z values can be specified individually using this menu).
+    New feature: Added a "Laptop" version which moves some of the [hotkeys](https://github.com/lukmuk/em-scalebartools/wiki/Hotkeys) from the Numpad to the number row (1-7). This is useful to benefit from the hotkeys without access to a numpad.
+    Simply select "EMScaleBarTools_Laptop" in Fiji to load the alternative hotkeys.
+    (1,2) --> De-/Increase scale bar length. (Use with ALT to set a specific scale bar length value)
+    (3,4) --> De-/Increase scale bar size (height). (Use with ALT to set a specific scale bar size scaling value)
+    (5) --> Add/Remove scale bar. (Use with ALT to swap between black/white color)
+    (6) --> Toogle between 4 corners for scale bar placement.
+    (7) --> Reset scale bar to default size and lower right corner.
+
+As always: Please double-check the scale-bar lengths created by this plugin before usage in publications. :-)
+
 ### v0.4 (April 23, 2024)
 
 - Small tweaks to the code, such as better resizing with Numpad hotkeys and more consistent spacing when switching scale bar & label positions
